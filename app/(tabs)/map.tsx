@@ -1,4 +1,5 @@
 import { Ionicons } from '@expo/vector-icons';
+import { LinearGradient } from 'expo-linear-gradient';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { ScrollView, StyleSheet, Text, View } from 'react-native';
 
@@ -18,12 +19,17 @@ export default function MapScreen() {
         <Text style={styles.eyebrow}>Ирц ба нэвтрэх код</Text>
         <Text style={styles.title}>QR Check-in</Text>
 
-        <View style={styles.mapCard}>
+        <LinearGradient
+          colors={['#f0e9ff', '#fff7fb']}
+          start={{ x: 0, y: 0 }}
+          end={{ x: 1, y: 1 }}
+          style={styles.mapCard}
+        >
           <View style={styles.mapPlaceholder}>
             <Ionicons name="qr-code" size={34} color={palette.accent} />
             <Text style={styles.mapText}>Энд event-ийн QR код болон check-in мэдээлэл харагдана</Text>
           </View>
-        </View>
+        </LinearGradient>
 
         <SectionHeader title="Ойрын check-in цэгүүд" />
         {nearbySpots.map((spot) => (
@@ -67,15 +73,16 @@ const styles = StyleSheet.create({
     marginTop: spacing.lg,
     marginBottom: spacing.xl,
     borderRadius: radius.xl,
-    backgroundColor: palette.surface,
     padding: spacing.md,
+    borderWidth: 1,
+    borderColor: palette.border,
   },
   mapPlaceholder: {
     height: 260,
     borderRadius: radius.lg,
-    backgroundColor: '#ece6db',
+    backgroundColor: 'rgba(255,255,255,0.78)',
     borderWidth: 1,
-    borderColor: '#e0d8ca',
+    borderColor: palette.border,
     alignItems: 'center',
     justifyContent: 'center',
     gap: 10,
@@ -93,6 +100,8 @@ const styles = StyleSheet.create({
     padding: spacing.md,
     borderRadius: radius.lg,
     backgroundColor: palette.surface,
+    borderWidth: 1,
+    borderColor: palette.border,
   },
   spotIcon: {
     width: 42,

@@ -6,15 +6,27 @@ type SectionHeaderProps = {
   title: string;
   actionLabel?: string;
   onPress?: () => void;
+  titleColor?: string;
+  actionColor?: string;
 };
 
-export function SectionHeader({ title, actionLabel, onPress }: SectionHeaderProps) {
+export function SectionHeader({
+  title,
+  actionLabel,
+  onPress,
+  titleColor,
+  actionColor,
+}: SectionHeaderProps) {
   return (
     <View style={styles.row}>
-      <Text style={styles.title}>{title}</Text>
+      <Text style={[styles.title, titleColor ? { color: titleColor } : null]}>
+        {title}
+      </Text>
       {actionLabel ? (
         <Pressable onPress={onPress}>
-          <Text style={styles.action}>{actionLabel}</Text>
+          <Text style={[styles.action, actionColor ? { color: actionColor } : null]}>
+            {actionLabel}
+          </Text>
         </Pressable>
       ) : null}
     </View>
@@ -34,8 +46,8 @@ const styles = StyleSheet.create({
     color: palette.text,
   },
   action: {
-    color: palette.textMuted,
+    color: palette.accent,
     fontSize: 12,
-    fontWeight: '600',
+    fontWeight: '700',
   },
 });

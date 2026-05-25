@@ -49,7 +49,7 @@ export function CustomTabBar({ state, navigation }: BottomTabBarProps) {
         <Ionicons
           name={meta.icon}
           size={18}
-          color={isFocused ? palette.surface : "rgba(255,255,255,0.55)"}
+          color={isFocused ? palette.accent : palette.textMuted}
         />
         <Text style={[styles.tabLabel, isFocused && styles.tabLabelActive]}>
           {meta.label}
@@ -105,14 +105,16 @@ const styles = StyleSheet.create({
     width: "88%",
     minWidth: 320,
     maxWidth: 420,
-    backgroundColor: "#171717",
+    backgroundColor: "rgba(255,255,255,0.94)",
     borderRadius: 999,
     paddingHorizontal: 18,
     paddingTop: 10,
     paddingBottom: 12,
-    shadowColor: "#000",
-    shadowOpacity: 0.2,
-    shadowRadius: 24,
+    borderWidth: 1,
+    borderColor: "rgba(255,255,255,0.75)",
+    shadowColor: palette.shadow,
+    shadowOpacity: 0.24,
+    shadowRadius: 28,
     shadowOffset: { width: 0, height: 14 },
     elevation: 20,
   },
@@ -135,11 +137,11 @@ const styles = StyleSheet.create({
   },
   tabLabel: {
     fontSize: 10,
-    fontWeight: "500",
-    color: "rgba(255,255,255,0.58)",
+    fontWeight: "600",
+    color: palette.textMuted,
   },
   tabLabelActive: {
-    color: palette.surface,
+    color: palette.accent,
   },
   centerWrap: {
     marginHorizontal: 10,
@@ -149,13 +151,13 @@ const styles = StyleSheet.create({
     width: 64,
     height: 64,
     borderRadius: 999,
-    backgroundColor: "rgba(255,255,255,0.08)",
+    backgroundColor: "rgba(111, 76, 255, 0.16)",
     alignItems: "center",
     justifyContent: "center",
     borderWidth: 3,
-    borderColor: "rgba(255,255,255,0.12)",
-    shadowColor: "#ff6f61",
-    shadowOpacity: 0.38,
+    borderColor: "rgba(255,255,255,0.82)",
+    shadowColor: palette.accent,
+    shadowOpacity: 0.32,
     shadowRadius: 18,
     shadowOffset: { width: 0, height: 8 },
   },
@@ -167,6 +169,6 @@ const styles = StyleSheet.create({
     justifyContent: "center",
     backgroundColor: palette.accent,
     borderWidth: 2,
-    borderColor: "#ffb5a4",
+    borderColor: "#d9cbff",
   },
 });

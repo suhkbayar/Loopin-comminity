@@ -8,7 +8,14 @@ import { palette, radius, spacing } from "../components/theme";
 
 export default function OnboardingScreen() {
   return (
-    <LinearGradient colors={["#f6f1e8", "#f8f7f3"]} style={styles.container}>
+    <LinearGradient
+      colors={["#f6f0ff", "#fff7fb", "#fff7ef"]}
+      start={{ x: 0, y: 0 }}
+      end={{ x: 1, y: 1 }}
+      style={styles.container}
+    >
+      <View style={styles.blobPrimary} />
+      <View style={styles.blobSecondary} />
       <SafeAreaView style={styles.safeArea}>
         <View style={styles.heroWrap}>
           <HeroImage
@@ -62,6 +69,24 @@ const styles = StyleSheet.create({
   container: {
     flex: 1,
   },
+  blobPrimary: {
+    position: "absolute",
+    top: 90,
+    left: -40,
+    width: 170,
+    height: 170,
+    borderRadius: 999,
+    backgroundColor: "rgba(111, 76, 255, 0.16)",
+  },
+  blobSecondary: {
+    position: "absolute",
+    right: -30,
+    bottom: 220,
+    width: 190,
+    height: 190,
+    borderRadius: 999,
+    backgroundColor: "rgba(255, 150, 114, 0.14)",
+  },
   safeArea: {
     flex: 1,
     paddingHorizontal: spacing.lg,
@@ -82,11 +107,13 @@ const styles = StyleSheet.create({
     paddingHorizontal: 18,
     paddingTop: 18,
     paddingBottom: 18,
-    backgroundColor: palette.surface,
+    backgroundColor: "rgba(255,255,255,0.88)",
     borderRadius: radius.xl,
-    shadowColor: "#130f26",
-    shadowOpacity: 0.12,
-    shadowRadius: 24,
+    borderWidth: 1,
+    borderColor: "rgba(255,255,255,0.7)",
+    shadowColor: palette.shadow,
+    shadowOpacity: 0.2,
+    shadowRadius: 26,
     shadowOffset: { width: 0, height: 14 },
     elevation: 10,
   },
@@ -124,11 +151,13 @@ const styles = StyleSheet.create({
     paddingVertical: 14,
     backgroundColor: palette.card,
     borderRadius: radius.lg,
+    borderWidth: 1,
+    borderColor: palette.border,
   },
   metricValue: {
     fontSize: 16,
     fontWeight: "800",
-    color: palette.text,
+    color: palette.accent,
   },
   metricLabel: {
     marginTop: 4,
@@ -150,14 +179,18 @@ const styles = StyleSheet.create({
   },
   dotActive: {
     width: 28,
-    backgroundColor: palette.text,
+    backgroundColor: palette.accent,
   },
   button: {
     marginTop: spacing.lg,
     borderRadius: 999,
-    backgroundColor: palette.text,
+    backgroundColor: palette.accent,
     paddingVertical: 15,
     alignItems: "center",
+    shadowColor: palette.accent,
+    shadowOpacity: 0.32,
+    shadowRadius: 18,
+    shadowOffset: { width: 0, height: 10 },
   },
   buttonText: {
     color: palette.surface,

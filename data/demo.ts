@@ -421,6 +421,143 @@ export const communities: Community[] = [
       { id: 'scoot-loop', title: 'Weekend rider', price: '29,000₮', note: 'Сарын ride + collab perk' },
     ],
   },
+  // Сургалт категорийн бүлгэмүүд
+  {
+    id: 'code-camp',
+    name: 'Code Camp UB',
+    category: 'Сургалт',
+    tagline: 'Бодит төслөөр суралцаж, хамтдаа ахиж, ажил олоорой.',
+    coverImage:
+      'https://images.unsplash.com/photo-1461749280684-dccba630e2f6?auto=format&fit=crop&w=1200&q=80',
+    location: 'Colab Space, Сүхбаатар дүүрэг',
+    priceLabel: '25,000₮-өөс эхэлнэ',
+    members: 342,
+    rating: 4.9,
+    verified: true,
+    nextEvent: 'Лха • 18:00',
+    intro:
+      'Веб хөгжүүлэлт, мобайл апп, өгөгдлийн шинжилгээ зэрэг чиглэлээр бодит төслөөр суралцах, менторын дэмжлэгтэй coding community.',
+    schedule: [
+      { day: 'Лхагва', activity: 'Project build session' },
+      { day: 'Баасан', activity: 'Code review & feedback' },
+      { day: 'Бямба', activity: 'Hackathon mini sprint' },
+    ],
+    benefits: [
+      'Бодит ажлын туршлага, portfolio бүтээнэ',
+      'Мэргэжлийн ментороос заавар авна',
+      'IT компаниудтай холбогдох боломжтой',
+    ],
+    rules: [
+      'Laptop болон tool-оо бэлдэж ирэх',
+      'Код нь хувийн хүчин чармайлтаар байх',
+    ],
+    plans: [
+      { id: 'code-session', title: 'Нэг удаагийн session', price: '25,000₮', note: '1 build session + mentoring' },
+      { id: 'code-month', title: 'Сарын гишүүн', price: '89,000₮', note: 'Бүх session + career support' },
+    ],
+  },
+  {
+    id: 'english-circle',
+    name: 'English Speaking Circle',
+    category: 'Сургалт',
+    tagline: 'Хэлний саадыг давж, итгэлтэйгээр ярьж сур.',
+    coverImage:
+      'https://images.unsplash.com/photo-1543269664-7eef42226a21?auto=format&fit=crop&w=1200&q=80',
+    location: 'British Council, Улаанбаатар',
+    priceLabel: '15,000₮-өөс эхэлнэ',
+    members: 278,
+    rating: 4.8,
+    verified: true,
+    nextEvent: 'Мяг • 19:00',
+    intro:
+      'Англи хэлний ярианы клуб — дебат, topic discussion, role play дасгалаар итгэлтэйгээр ярих чадвараа хөгжүүл.',
+    schedule: [
+      { day: 'Мягмар', activity: 'Topic debate session' },
+      { day: 'Пүрэв', activity: 'Presentation practice' },
+      { day: 'Бямба', activity: 'Movie & discussion night' },
+    ],
+    benefits: [
+      'Speaking confidence эрс дээшилнэ',
+      'IELTS, TOEFL бэлтгэлд тусална',
+      'Гадаадын оюутан, ажилтантай танилцана',
+    ],
+    rules: [
+      'Session дотор зөвхөн англи хэлээр ярих',
+      'Бусдыг тасалдуулахгүй байх',
+    ],
+    plans: [
+      { id: 'eng-drop', title: 'Нэг удаагийн клуб', price: '15,000₮', note: '1 speaking session' },
+      { id: 'eng-month', title: 'Сарын эрх', price: '55,000₮', note: 'Бүх session + feedback' },
+    ],
+  },
+  {
+    id: 'design-lab',
+    name: 'UX Design Lab',
+    category: 'Сургалт',
+    tagline: 'Дизайн сэтгэлгээ, хэрэглэгчийн туршлагыг практикт эзэмш.',
+    coverImage:
+      'https://images.unsplash.com/photo-1561070791-2526d30994b5?auto=format&fit=crop&w=1200&q=80',
+    location: 'Impact Hub, Чингэлтэй дүүрэг',
+    priceLabel: '30,000₮-өөс эхэлнэ',
+    members: 196,
+    rating: 4.7,
+    verified: true,
+    nextEvent: 'Пүр • 17:30',
+    intro:
+      'UI/UX дизайны суурь болон ахисан түвшний мэдлэгийг Figma, design system, user research-ийн дасгалаар практикт эзэмшинэ.',
+    schedule: [
+      { day: 'Пүрэв', activity: 'Figma workshop' },
+      { day: 'Бямба', activity: 'Portfolio critique session' },
+      { day: 'Сар бүр', activity: 'Industry design talk' },
+    ],
+    benefits: [
+      'Figma, Prototyping чадварыг дадлагаар эзэмшинэ',
+      'Мэргэжлийн дизайнераас шүүмж авна',
+      'Ажлын байрны portfolio бүтээнэ',
+    ],
+    rules: [
+      'Figma account урьдчилан нээж ирэх',
+      'Critique session дээр бүтээлч хандлага барих',
+    ],
+    plans: [
+      { id: 'design-class', title: 'Нэг workshop', price: '30,000₮', note: '1 hands-on session' },
+      { id: 'design-pro', title: 'Pro гишүүн', price: '95,000₮', note: 'Бүх workshop + mentoring' },
+    ],
+  },
+  {
+    id: 'finance-club',
+    name: 'Personal Finance Club',
+    category: 'Сургалт',
+    tagline: 'Мөнгөө удирдаж сур, санхүүгийн эрх чөлөөнд хүр.',
+    coverImage:
+      'https://images.unsplash.com/photo-1554224155-6726b3ff858f?auto=format&fit=crop&w=1200&q=80',
+    location: 'Khan Bank Conference Hall',
+    priceLabel: '20,000₮-өөс эхэлнэ',
+    members: 231,
+    rating: 4.8,
+    verified: true,
+    nextEvent: 'Баа • 19:00',
+    intro:
+      'Хувийн санхүү, хөрөнгө оруулалт, төсөв гаргах, зээл удирдах зэрэг амьдрал дахь санхүүгийн шийдвэрүүдийг практик байдлаар сурна.',
+    schedule: [
+      { day: 'Баасан', activity: 'Investment basics talk' },
+      { day: 'Ням', activity: 'Budget & savings workshop' },
+      { day: 'Сар бүр', activity: 'Guest speaker: финансчин' },
+    ],
+    benefits: [
+      'Хувийн санхүүгийн мэдлэг бодитоор нэмэгдэнэ',
+      'Хөрөнгө оруулалтын суурь ойлголт бүрдэнэ',
+      'Санхүүгийн зөвлөхтэй холбогдох боломж',
+    ],
+    rules: [
+      'Асуулт, хэлэлцүүлгийг дэмжих',
+      'Хувийн санхүүгийн мэдээллийг хүндэтгэлтэй хадгалах',
+    ],
+    plans: [
+      { id: 'fin-talk', title: 'Нэг удаагийн лекц', price: '20,000₮', note: '1 talk + material' },
+      { id: 'fin-club', title: 'Клубийн гишүүн', price: '65,000₮', note: 'Сарын бүх session + зөвлөгөө' },
+    ],
+  },
 ];
 
 export const events: CommunityEvent[] = [
@@ -623,6 +760,127 @@ export const events: CommunityEvent[] = [
     vipPrice: 15000,
     hostName: 'Saruul E.',
     hostRole: 'Ride host',
+  },
+  // Сургалт болон Көүч категорийн events
+  {
+    id: 'code-bootcamp-day',
+    communityId: 'code-camp',
+    title: 'Frontend Bootcamp Өдөр',
+    summary: 'HTML, CSS, React суурь — нэг өдрийн эрчимт сургалт.',
+    description:
+      'Нэг өдрийн эрчимт frontend bootcamp: суурь HTML/CSS дасгалаас React component бүтээх хүртэл гарын авлагатай, менторын дэмжлэгтэй явна.',
+    coverImage:
+      'https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=1200&q=80',
+    dateLabel: '5-р сарын 24, Бямба',
+    timeLabel: '10:00 - 17:00',
+    location: 'Colab Space, Сүхбаатар дүүрэг',
+    mapLink: 'https://maps.google.com/?q=Ulaanbaatar',
+    attendeeCount: 31,
+    maxParticipants: 40,
+    standardPrice: 49000,
+    vipPrice: 89000,
+    hostName: 'Gantulga N.',
+    hostRole: 'Lead Instructor',
+  },
+  {
+    id: 'english-debate',
+    communityId: 'english-circle',
+    title: 'Oxford Debate Night',
+    summary: 'Шүүгчтэй, дүрэмтэй дебат — speaking skill дараагийн түвшинд.',
+    description:
+      'Мэтгэлцээний дүрэмтэй Oxford-format дебат: баг сонгох, topic тараах, 20 минут бэлтгэх, дараа нь дебат явуулна. Шүүгч feedback өгнө.',
+    coverImage:
+      'https://images.unsplash.com/photo-1475721027785-f74eccf877e2?auto=format&fit=crop&w=1200&q=80',
+    dateLabel: '5-р сарын 20, Мягмар',
+    timeLabel: '19:00 - 21:00',
+    location: 'British Council, Улаанбаатар',
+    mapLink: 'https://maps.google.com/?q=British+Council+Ulaanbaatar',
+    attendeeCount: 24,
+    maxParticipants: 32,
+    standardPrice: 15000,
+    vipPrice: 28000,
+    hostName: 'Oyunerdene B.',
+    hostRole: 'Facilitator',
+  },
+  {
+    id: 'figma-workshop',
+    communityId: 'design-lab',
+    title: 'Figma Auto Layout Workshop',
+    summary: 'Auto layout, component variants — дизайн ажлын урсгалаа хурдасга.',
+    description:
+      'Figma дахь auto layout болон component variants-ийн advanced хэрэглээг практик дасгалаар эзэмшинэ. Дотроо mini design challenge хийгдэнэ.',
+    coverImage:
+      'https://images.unsplash.com/photo-1609921212029-bb5a28e60960?auto=format&fit=crop&w=1200&q=80',
+    dateLabel: '5-р сарын 22, Пүрэв',
+    timeLabel: '17:30 - 20:00',
+    location: 'Impact Hub, Чингэлтэй дүүрэг',
+    mapLink: 'https://maps.google.com/?q=Ulaanbaatar',
+    attendeeCount: 18,
+    maxParticipants: 25,
+    standardPrice: 30000,
+    vipPrice: 55000,
+    hostName: 'Zolboo D.',
+    hostRole: 'UX Designer & Mentor',
+  },
+  {
+    id: 'invest-101',
+    communityId: 'finance-club',
+    title: 'Хувьцаанд хөрөнгө оруулах 101',
+    summary: 'МХБ болон гадаадын зах зээлд хэрхэн эхлэх — практик лекц.',
+    description:
+      'Монголын Хөрөнгийн Бирж болон гадаадын зах зээлд хөрөнгө оруулах суурь мэдлэг, бодит жишээ, Q&A бүхий интерактив лекц.',
+    coverImage:
+      'https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1200&q=80',
+    dateLabel: '5-р сарын 23, Баасан',
+    timeLabel: '19:00 - 21:00',
+    location: 'Khan Bank Conference Hall',
+    mapLink: 'https://maps.google.com/?q=Khan+Bank+Ulaanbaatar',
+    attendeeCount: 42,
+    maxParticipants: 60,
+    standardPrice: 20000,
+    vipPrice: 38000,
+    hostName: 'Munkh-Erdene S.',
+    hostRole: 'Санхүүгийн зөвлөх',
+  },
+  {
+    id: 'python-data',
+    communityId: 'code-camp',
+    title: 'Python & Data Analytics Intro',
+    summary: 'Python суурь болон pandas-аар өгөгдөл шинжил — 3 цагийн workshop.',
+    description:
+      'Python суурь syntax болон pandas library ашиглан бодит dataset шинжлэх дасгал хийнэ. Jupyter notebook-тэй ажиллана.',
+    coverImage:
+      'https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=1200&q=80',
+    dateLabel: '5-р сарын 28, Лхагва',
+    timeLabel: '18:00 - 21:00',
+    location: 'Colab Space, Сүхбаатар дүүрэг',
+    mapLink: 'https://maps.google.com/?q=Ulaanbaatar',
+    attendeeCount: 27,
+    maxParticipants: 35,
+    standardPrice: 35000,
+    vipPrice: 65000,
+    hostName: 'Anujin T.',
+    hostRole: 'Data Engineer',
+  },
+  {
+    id: 'portfolio-critique',
+    communityId: 'design-lab',
+    title: 'Design Portfolio Critique',
+    summary: 'Дизайны portfolio-оо мэргэжлийн нүдээр шүүлгэж, ажлын байр олоорой.',
+    description:
+      'Оролцогч бүр portfolio-оо 5 минут танилцуулж, мэргэжилтэн болон бусад дизайнерын шүүмжийг хүлээн авна. Ажлын байр олоход чиглэсэн зөвлөгөө өгнө.',
+    coverImage:
+      'https://images.unsplash.com/photo-1586717791821-3f44a563fa4c?auto=format&fit=crop&w=1200&q=80',
+    dateLabel: '5-р сарын 31, Ням',
+    timeLabel: '15:00 - 18:00',
+    location: 'Impact Hub, Чингэлтэй дүүрэг',
+    mapLink: 'https://maps.google.com/?q=Ulaanbaatar',
+    attendeeCount: 14,
+    maxParticipants: 20,
+    standardPrice: 25000,
+    vipPrice: 45000,
+    hostName: 'Enkhtur G.',
+    hostRole: 'Senior Product Designer',
   },
 ];
 

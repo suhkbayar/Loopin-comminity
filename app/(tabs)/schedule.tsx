@@ -1,4 +1,5 @@
 import { Ionicons } from '@expo/vector-icons';
+import { LinearGradient } from 'expo-linear-gradient';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { ScrollView, StyleSheet, Text, View } from 'react-native';
 
@@ -20,7 +21,12 @@ export default function ScheduleScreen() {
         <Text style={styles.eyebrow}>Миний 7 хоногийн хэмнэл</Text>
         <Text style={styles.title}>Хэв маяг төлөвлөгч</Text>
 
-        <View style={styles.scoreCard}>
+        <LinearGradient
+          colors={['#6f4cff', '#9d7dff', '#ffc38e']}
+          start={{ x: 0, y: 0 }}
+          end={{ x: 1, y: 1 }}
+          style={styles.scoreCard}
+        >
           <View>
             <Text style={styles.scoreLabel}>Тогтвортой байдлын оноо</Text>
             <Text style={styles.scoreValue}>87%</Text>
@@ -29,7 +35,7 @@ export default function ScheduleScreen() {
             <Ionicons name="flame" size={18} color={palette.accent} />
             <Text style={styles.scoreBadgeText}>12 өдрийн цуврал</Text>
           </View>
-        </View>
+        </LinearGradient>
 
         <SectionHeader title="Энэ 7 хоног" />
         {weeklyPlan.map((item, index) => (
@@ -98,26 +104,29 @@ const styles = StyleSheet.create({
     marginBottom: spacing.xl,
     padding: spacing.lg,
     borderRadius: radius.xl,
-    backgroundColor: palette.surface,
     flexDirection: 'row',
     justifyContent: 'space-between',
     alignItems: 'center',
+    shadowColor: palette.accent,
+    shadowOpacity: 0.18,
+    shadowRadius: 22,
+    shadowOffset: { width: 0, height: 12 },
   },
   scoreLabel: {
     fontSize: 13,
-    color: palette.textMuted,
+    color: 'rgba(255,255,255,0.78)',
   },
   scoreValue: {
     marginTop: 8,
     fontSize: 34,
     fontWeight: '800',
-    color: palette.text,
+    color: palette.surface,
   },
   scoreBadge: {
     flexDirection: 'row',
     alignItems: 'center',
     gap: 8,
-    backgroundColor: palette.accentSoft,
+    backgroundColor: 'rgba(255,255,255,0.9)',
     paddingHorizontal: 14,
     paddingVertical: 10,
     borderRadius: 999,
@@ -134,6 +143,8 @@ const styles = StyleSheet.create({
     borderRadius: radius.lg,
     backgroundColor: palette.surface,
     marginBottom: spacing.md,
+    borderWidth: 1,
+    borderColor: palette.border,
   },
   planIndex: {
     width: 42,
@@ -177,7 +188,7 @@ const styles = StyleSheet.create({
     width: 44,
     height: 44,
     borderRadius: 16,
-    backgroundColor: palette.surface,
+    backgroundColor: palette.accentSoft,
     alignItems: 'center',
     justifyContent: 'center',
   },
@@ -203,6 +214,8 @@ const styles = StyleSheet.create({
     borderRadius: radius.lg,
     backgroundColor: palette.surface,
     marginBottom: spacing.sm,
+    borderWidth: 1,
+    borderColor: palette.border,
   },
   checkInTitle: {
     fontSize: 15,

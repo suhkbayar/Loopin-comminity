@@ -179,6 +179,8 @@ const styles = StyleSheet.create({
     height: 42,
     borderRadius: 999,
     backgroundColor: palette.surface,
+    borderWidth: 1,
+    borderColor: palette.border,
     alignItems: "center",
     justifyContent: "center",
   },
@@ -192,6 +194,8 @@ const styles = StyleSheet.create({
     padding: spacing.lg,
     borderRadius: radius.xl,
     backgroundColor: palette.surface,
+    borderWidth: 1,
+    borderColor: palette.border,
   },
   category: {
     fontSize: 12,
@@ -221,7 +225,7 @@ const styles = StyleSheet.create({
     flex: 1,
     padding: spacing.md,
     borderRadius: radius.lg,
-    backgroundColor: palette.card,
+    backgroundColor: palette.surfaceSoft,
   },
   metaValue: {
     fontSize: 16,
@@ -245,6 +249,8 @@ const styles = StyleSheet.create({
     borderRadius: radius.lg,
     backgroundColor: palette.surface,
     marginBottom: spacing.sm,
+    borderWidth: 1,
+    borderColor: palette.border,
   },
   scheduleDay: {
     fontSize: 12,
@@ -265,6 +271,8 @@ const styles = StyleSheet.create({
     borderRadius: radius.lg,
     backgroundColor: palette.surface,
     marginBottom: spacing.sm,
+    borderWidth: 1,
+    borderColor: palette.border,
   },
   planContent: {
     flex: 1,
@@ -305,6 +313,8 @@ const styles = StyleSheet.create({
     borderRadius: radius.lg,
     backgroundColor: palette.surface,
     marginBottom: spacing.sm,
+    borderWidth: 1,
+    borderColor: palette.border,
   },
   eventTitle: {
     fontSize: 15,
@@ -327,7 +337,7 @@ const styles = StyleSheet.create({
     paddingHorizontal: spacing.lg,
     paddingTop: spacing.md,
     paddingBottom: spacing.xl,
-    backgroundColor: "rgba(246, 244, 239, 0.96)",
+    backgroundColor: "rgba(248, 244, 255, 0.96)",
     borderTopWidth: 1,
     borderTopColor: palette.border,
   },
